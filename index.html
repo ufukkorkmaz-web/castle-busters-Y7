@@ -496,55 +496,60 @@ const UNITS = [
   { key:'beast',   name:'BEAST',   cost:50, dmg:50, speed:55,  range:0,   d:128, emoji:'\u{1F479}' }
 ];
 
-/* ============================ QUESTIONS (45) ============================
+/* ============================ QUESTIONS (50) ============================
    options: 4 choices, answer: index (0-3) of the correct one.
    Each team gets its own shuffled deck, and the 4 options are shuffled on every question. */
 const QUESTIONS = [
-  { q:"I ____ yoga classes every Wednesday and Saturday.", options:["accept", "attend", "invite", "occur"], answer:1 },
-  { q:"You can trust your real friends because they always ____ you ____ when you need help.", options:["back up", "come over", "count on", "get on well with"], answer:0 },
-  { q:"Here's a quick ____ to your question.", options:["event", "invitation", "response", "apology"], answer:2 },
-  { q:"True friendship ____ when someone knows and supports you.", options:["accepts", "attends", "occurs", "invites"], answer:2 },
-  { q:"If you ____ the invitation, you can ask for more information about the event.", options:["apologize", "accept", "attend", "back up"], answer:1 },
-  { q:"We always ____ each other, especially when things get difficult.", options:["count on", "come over", "get on well with", "have things in common"], answer:0 },
-  { q:"I'm at home. Would you like to ____ for dinner?", options:["attend", "invite", "come over", "back up"], answer:2 },
-  { q:"His family ____ me to stay with them for a few weeks.", options:["occurred", "invited", "accepted", "counted on"], answer:1 },
-  { q:"We sometimes argue, but I usually ____ her.", options:["count on", "get on well with", "back up", "have things in common"], answer:1 },
-  { q:"Which word means extremely interesting and exciting?", options:["Occupied", "Stuffed", "Thrilling", "Ordinary"], answer:2 },
-  { q:"No more food for me, thanks. I'm ____!", options:["occupied", "stuffed", "thrilling", "exhausted"], answer:1 },
-  { q:"She ____ for not accepting our invitation. She was really sorry.", options:["responded", "invited", "apologized", "occurred"], answer:2 },
-  { q:"I didn't think Larry and Patricia ____ , but they enjoyed talking all evening.", options:["got on well", "counted on", "backed up", "had things in common"], answer:3 },
-  { q:"Which word means a place where people pay to watch films?", options:["Theatre", "Movie theater", "Concert hall", "Library"], answer:1 },
-  { q:"He is fully ____ with work. I cannot reach him.", options:["thrilled", "stuffed", "occupied", "available"], answer:2 },
-  { q:"She's a very ____ woman who is always there to help people in need.", options:["honest", "caring", "loyal", "calm"], answer:1 },
-  { q:"He is ____. I can't trust him because I caught him lying.", options:["reliable", "outgoing", "dishonest", "laid-back"], answer:2 },
-  { q:"My son owes his success to his ____ lifestyle. He exercises regularly and studies efficiently.", options:["self-disciplined", "fashionable", "solemn", "sharing"], answer:0 },
-  { q:"She always arrives on time for her appointments. She's very ____.", options:["outgoing", "punctual", "reliable", "honest"], answer:1 },
-  { q:"Which word describes someone who enjoys meeting people and making new friends?", options:["Calm", "Caring", "Outgoing", "Laid-back"], answer:2 },
-  { q:"My sister always looks stylish because she likes wearing ____ clothes.", options:["solemn", "fashionable", "boring", "awesome"], answer:1 },
-  { q:"Stella is a ____ girl. She never gets worried about small problems.", options:["dishonest", "self-disciplined", "laid-back", "punctual"], answer:2 },
-  { q:"Bill and I are always ____ with each other. We never tell lies.", options:["loyal", "honest", "sharing", "outgoing"], answer:1 },
-  { q:"She is a ____ person. She always gives her snacks to her friends.", options:["caring", "reliable", "sharing", "solemn"], answer:2 },
-  { q:"The movie was so ____ that I fell asleep while watching it.", options:["awesome", "fashionable", "boring", "thrilling"], answer:2 },
-  { q:"Which word means extremely impressive or amazing?", options:["Awesome", "Solemn", "Calm", "Honest"], answer:0 },
-  { q:"It's important to stay ____ during an emergency.", options:["outgoing", "calm", "dishonest", "fashionable"], answer:1 },
-  { q:"He was a very ____ man. You could always trust him to keep his promises.", options:["boring", "laid-back", "reliable", "sharing"], answer:2 },
-  { q:"I become a ____ girl when I am with my aunt. We read books and visit museums.", options:["solemn", "outgoing", "awesome", "caring"], answer:0 },
-  { q:"Dogs are our ____ friends. They never leave us.", options:["punctual", "loyal", "dishonest", "self-disciplined"], answer:1 },
-  { q:"____ clothes are suitable for everyday situations and are not formal.", options:["Formal", "Casual", "Stylish", "Individual"], answer:1 },
-  { q:"The teacher has prepared a few different ____ games to attract students' attention.", options:["relaxing", "ridiculous", "educational", "unbearable"], answer:2 },
-  { q:"It was a ____ performance by the actor. You should definitely watch this movie!", options:["healthy", "individual", "fantastic", "casual"], answer:2 },
-  { q:"The restaurant offers a variety of ____ foods.", options:["healthy", "loud", "formal", "ridiculous"], answer:0 },
-  { q:"The team's performance last night was very ____. They did a great job!", options:["relaxed", "impressive", "unbearable", "casual"], answer:1 },
-  { q:"I like ____ sports such as swimming and archery.", options:["individual", "educational", "stylish", "formal"], answer:0 },
-  { q:"Heavy metal music is not for everyone. It is too ____.", options:["relaxing", "healthy", "loud", "calm"], answer:2 },
-  { q:"My best friend is such a ____ person that he never worries about anything.", options:["ridiculous", "relaxed", "impressive", "unbearable"], answer:1 },
-  { q:"On my last holiday, I did a lot of ____ activities such as trekking and yoga.", options:["loud", "formal", "relaxing", "individual"], answer:2 },
-  { q:"I am not a fan of romantic comedies. I think they are ____.", options:["fantastic", "ridiculous", "healthy", "educational"], answer:1 },
-  { q:"Her preference is for comfortable rather than ____ clothes.", options:["stylish", "casual", "formal", "individual"], answer:0 },
-  { q:"Roger seemed confident and ____ before the important match.", options:["loud", "unbearable", "calm", "ridiculous"], answer:2 },
-  { q:"Ally can't stand listening to techno music. It is ____ for him.", options:["impressive", "unbearable", "relaxing", "fantastic"], answer:1 },
-  { q:"It is suggested to wear formal clothes rather than ____ clothes for a job interview.", options:["smart", "educational", "healthy", "individual"], answer:0 },
-  { q:"We always wore ____ clothes at school. It was a must.", options:["casual", "relaxed", "formal", "stylish"], answer:2 }
+  { q:"Which icon is about small things you notice?", options:["Details", "Rules", "Trends", "Ethics"], answer:0 },
+  { q:"Which icon is about things that repeat?", options:["Patterns", "Details", "Big Idea", "Ethics"], answer:0 },
+  { q:"Which icon shows what is going up or down?", options:["Trends", "Rules", "Details", "Ethics"], answer:0 },
+  { q:"Which icon is about the past, now and the future?", options:["Over Time", "Patterns", "Ethics", "Rules"], answer:0 },
+  { q:"Which icon is about the special words of a subject?", options:["Language of the Discipline", "Trends", "Big Idea", "Over Time"], answer:0 },
+  { q:"Which icon joins different school subjects?", options:["Across Disciplines", "Over Time", "Rules", "Details"], answer:0 },
+  { q:"Which icon is about what different people think?", options:["Multiple Perspectives", "Patterns", "Trends", "Rules"], answer:0 },
+  { q:"Which icon is about right and wrong?", options:["Ethics", "Details", "Trends", "Patterns"], answer:0 },
+  { q:"Which icon is about what we must follow?", options:["Rules", "Details", "Big Idea", "Trends"], answer:0 },
+  { q:"Which icon is about things we don’t know yet?", options:["Unanswered Questions", "Trends", "Rules", "Patterns"], answer:0 },
+  { q:"Which icon is about the main idea?", options:["Big Idea", "Details", "Over Time", "Rules"], answer:0 },
+  { q:"Many people start to like the same thing. This is a ____.", options:["trend", "rule", "detail", "question"], answer:0 },
+  { q:"Red, blue, red, blue is a ____.", options:["pattern", "trend", "question", "rule"], answer:0 },
+  { q:"A doctor’s special words are part of the ____ of medicine.", options:["language", "ethics", "trend", "pattern"], answer:0 },
+  { q:"You use Maths and English together. You work ____ disciplines.", options:["across", "under", "before", "without"], answer:0 },
+  { q:"A detective looks for small clues. Which icon helps?", options:["Details", "Trends", "Ethics", "Over Time"], answer:0 },
+  { q:"What does AI stand for?", options:["Artificial Intelligence", "Automatic Internet", "Active Information", "Advanced Image"], answer:0 },
+  { q:"When AI makes up false information, it is called a ____.", options:["hallucination", "pattern", "trend", "prompt"], answer:0 },
+  { q:"What does GIGO stand for?", options:["Garbage In, Garbage Out", "Good Ideas, Good Output", "Get Information, Go Online", "Great Input, Great Offer"], answer:0 },
+  { q:"If you give AI poor information, you will probably get ____ answers.", options:["poor", "perfect", "secret", "honest"], answer:0 },
+  { q:"The instruction you type to an AI is called a ____.", options:["prompt", "password", "pattern", "program"], answer:0 },
+  { q:"AI learns mostly by finding ____ in large amounts of data.", options:["patterns", "feelings", "dreams", "opinions"], answer:0 },
+  { q:"When an AI sounds very sure but is wrong, this is called ____.", options:["overconfidence", "creativity", "teamwork", "empathy"], answer:0 },
+  { q:"What should you do with an important answer from AI?", options:["check it with a reliable source", "believe it immediately", "share it with everyone", "memorise it"], answer:0 },
+  { q:"A “cognitive trap” is a mistake in the way we ____.", options:["think", "walk", "spell", "draw"], answer:0 },
+  { q:"Which prompt is likely to get the best answer?", options:["Give me three easy facts about pandas", "Tell me stuff", "Pandas", "Do it"], answer:0 },
+  { q:"Which statement about AI is true?", options:["It can make mistakes", "It is always right", "It has real feelings", "It knows the future"], answer:0 },
+  { q:"Seeing a face in the clouds shows that our brains look for ____.", options:["patterns", "rules", "trends", "ethics"], answer:0 },
+  { q:"What does the S in SCAMPER stand for?", options:["Substitute", "Search", "Solve", "Share"], answer:0 },
+  { q:"What does the C in SCAMPER stand for?", options:["Combine", "Copy", "Count", "Choose"], answer:0 },
+  { q:"What does the A in SCAMPER stand for?", options:["Adapt", "Ask", "Add", "Agree"], answer:0 },
+  { q:"What does the M in SCAMPER stand for?", options:["Modify", "Measure", "Memorise", "Match"], answer:0 },
+  { q:"What does the P in SCAMPER stand for?", options:["Put to another use", "Plan the project", "Practise again", "Present to others"], answer:0 },
+  { q:"What does the E in SCAMPER stand for?", options:["Eliminate", "Explain", "Examine", "Enjoy"], answer:0 },
+  { q:"What does the R in SCAMPER stand for?", options:["Reverse", "Repeat", "Record", "Read"], answer:0 },
+  { q:"Using paper straws instead of plastic ones is an example of ____.", options:["Substitute", "Reverse", "Eliminate", "Combine"], answer:0 },
+  { q:"A phone with a camera is an example of ____.", options:["Combine", "Reverse", "Eliminate", "Substitute"], answer:0 },
+  { q:"Making earphones with no wires is an example of ____.", options:["Eliminate", "Combine", "Reverse", "Put to another use"], answer:0 },
+  { q:"Using an old jar as a pencil holder is an example of ____.", options:["Put to another use", "Reverse", "Eliminate", "Combine"], answer:0 },
+  { q:"SCAMPER is a tool that helps you ____.", options:["think of new ideas", "check spelling", "remember dates", "draw maps"], answer:0 },
+  { q:"What does SEL stand for?", options:["Social and Emotional Learning", "School English Lessons", "Simple Easy Learning", "Science and English Language"], answer:0 },
+  { q:"Knowing your own feelings and strengths is called ____.", options:["self-awareness", "social awareness", "relationship skills", "decision-making"], answer:0 },
+  { q:"Staying calm and controlling your reactions is called ____.", options:["self-management", "social awareness", "self-awareness", "teamwork"], answer:0 },
+  { q:"Understanding how other people feel is called ____.", options:["empathy", "confidence", "creativity", "patience"], answer:0 },
+  { q:"Listening well and working in a team are ____.", options:["relationship skills", "silent letters", "AI hallucinations", "SCAMPER steps"], answer:0 },
+  { q:"Thinking about the results before you choose is ____ decision-making.", options:["responsible", "quick", "lucky", "careless"], answer:0 },
+  { q:"You are angry. What is a good first step?", options:["take a deep breath", "shout at someone", "slam the door", "send a rude message"], answer:0 },
+  { q:"Your friend looks sad. What is the kindest thing to do?", options:["ask if they are OK and listen", "laugh at them", "ignore them", "tell everyone about it"], answer:0 },
+  { q:"Noticing what your classmates need and respecting differences is ____.", options:["social awareness", "self-management", "overconfidence", "pattern recognition"], answer:0 },
+  { q:"“I can’t do this yet, but I can practise” shows a ____ mindset.", options:["growth", "fixed", "lazy", "closed"], answer:0 }
 ];
 
 /* ============================ HELPERS ============================ */
@@ -1268,7 +1273,6 @@ function renderQuestion(team) {
   u.card.classList.remove('locked');
   u.qtext.innerHTML = '';
   const qs = document.createElement('span'); qs.textContent = q.q; u.qtext.appendChild(qs);
-  fitQuestionText(u.qtext, qs);
   u.opts.innerHTML = '';
   st.opts.forEach((o, idx) => {
     const b = el('button', 'opt');
@@ -1276,6 +1280,7 @@ function renderQuestion(team) {
     b.addEventListener('pointerdown', e => { e.preventDefault(); answer(team, idx, b); });
     u.opts.appendChild(b);
   });
+  fitQuestionText(u.qtext, qs);   // after the answers: their height decides the room left
 }
 
 // Load the next question. If the game is paused by the help screen, remember to do it when play resumes.
@@ -1656,7 +1661,7 @@ document.getElementById('mute').addEventListener('click', e => {
    The game saves itself in the browser (localStorage) about once a second.
    When the page is opened again it offers "Continue game" or "New game".
    A save made with a different question list is ignored automatically.        */
-const SAVE_KEY = 'castleClash.save.v1';
+const SAVE_KEY = 'castleClash.revision.save.v1';
 const hashStr = str => { let h = 0; for (let i = 0; i < str.length; i++) h = (h * 31 + str.charCodeAt(i)) | 0; return h; };
 const FP = hashStr(JSON.stringify(QUESTIONS)) + ':' + CONFIG.CASTLE_HP;
 function storeGet()   { try { return JSON.parse(localStorage.getItem(SAVE_KEY)); } catch (e) { return null; } }
@@ -2007,7 +2012,7 @@ document.getElementById('restart').addEventListener('click', () => { if (confirm
   running = false;                                      // paused until START is pressed on the intro screen
   buildIntroArt();
   document.querySelector('.ititle').insertAdjacentHTML('beforebegin', CREST);
-  document.querySelector('.ititle').insertAdjacentHTML('afterend', '<div class="iribbon">VOCABULARY BATTLE</div>');
+  document.querySelector('.ititle').insertAdjacentHTML('afterend', '<div class="iribbon">YEAR 7</div>');
   startIntroScene();
   introEl.style.display = 'flex';
   document.getElementById('istart').focus({ preventScroll: true });
